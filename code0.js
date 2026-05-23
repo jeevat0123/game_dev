@@ -401,7 +401,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(11488668);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(12406556);
 }
 }
 }
@@ -426,7 +426,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(9776356);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(12408324);
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
@@ -455,7 +455,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(8959420);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(12409468);
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
@@ -488,7 +488,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(9325876);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(12410876);
 }
 }
 }
@@ -603,7 +603,7 @@ gdjs.copyArray(runtimeScene.getObjects("FlatLightJoystick"), gdjs.WorldMapCode.G
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
 for (var i = 0, k = 0, l = gdjs.WorldMapCode.GDFlatLightJoystickObjects1.length;i<l;++i) {
-    if ( gdjs.WorldMapCode.GDFlatLightJoystickObjects1[i].StickForceX(null) > 0.2 ) {
+    if ( gdjs.WorldMapCode.GDFlatLightJoystickObjects1[i].StickForceX(null) > 0.4 ) {
         isConditionTrue_0 = true;
         gdjs.WorldMapCode.GDFlatLightJoystickObjects1[k] = gdjs.WorldMapCode.GDFlatLightJoystickObjects1[i];
         ++k;
@@ -628,7 +628,7 @@ gdjs.copyArray(runtimeScene.getObjects("FlatLightJoystick"), gdjs.WorldMapCode.G
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
 for (var i = 0, k = 0, l = gdjs.WorldMapCode.GDFlatLightJoystickObjects1.length;i<l;++i) {
-    if ( gdjs.WorldMapCode.GDFlatLightJoystickObjects1[i].StickForceX(null) < -(0.2) ) {
+    if ( gdjs.WorldMapCode.GDFlatLightJoystickObjects1[i].StickForceX(null) < -(0.4) ) {
         isConditionTrue_0 = true;
         gdjs.WorldMapCode.GDFlatLightJoystickObjects1[k] = gdjs.WorldMapCode.GDFlatLightJoystickObjects1[i];
         ++k;
@@ -653,7 +653,7 @@ gdjs.copyArray(runtimeScene.getObjects("FlatLightJoystick"), gdjs.WorldMapCode.G
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
 for (var i = 0, k = 0, l = gdjs.WorldMapCode.GDFlatLightJoystickObjects1.length;i<l;++i) {
-    if ( gdjs.WorldMapCode.GDFlatLightJoystickObjects1[i].StickForceY(null) > 0.2 ) {
+    if ( gdjs.WorldMapCode.GDFlatLightJoystickObjects1[i].StickForceY(null) > 0.4 ) {
         isConditionTrue_0 = true;
         gdjs.WorldMapCode.GDFlatLightJoystickObjects1[k] = gdjs.WorldMapCode.GDFlatLightJoystickObjects1[i];
         ++k;
@@ -678,7 +678,7 @@ gdjs.copyArray(runtimeScene.getObjects("FlatLightJoystick"), gdjs.WorldMapCode.G
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
 for (var i = 0, k = 0, l = gdjs.WorldMapCode.GDFlatLightJoystickObjects1.length;i<l;++i) {
-    if ( gdjs.WorldMapCode.GDFlatLightJoystickObjects1[i].StickForceY(null) < -(0.2) ) {
+    if ( gdjs.WorldMapCode.GDFlatLightJoystickObjects1[i].StickForceY(null) < -(0.4) ) {
         isConditionTrue_0 = true;
         gdjs.WorldMapCode.GDFlatLightJoystickObjects1[k] = gdjs.WorldMapCode.GDFlatLightJoystickObjects1[i];
         ++k;
